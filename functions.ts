@@ -41,3 +41,4 @@ const Add1:mathoperation=(a1,a2):number=>a1+a2;
 const Subtract:mathoperation=(a1,a2):number=>a1-a2;
 console.log(Add1(a1,a2));
 console.log(Subtract(a1,a2));
+changes from git hub
